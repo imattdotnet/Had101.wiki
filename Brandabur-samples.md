@@ -4,7 +4,7 @@
 
 This is a project I created inside PayPal, working with a SME. This will not be publicly available and is published for information only. Not for re-use.
 
-[Hadoop 101 lesson plan + course](https://github.com/imattdotnet/Had101/LessonPlan.md)
+[Hadoop 101 lesson plan + course](https://github.com/imattdotnet/Had101/blob/master/LessonPlan.md)
 
 ## **Technical documentation
 
