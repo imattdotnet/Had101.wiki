@@ -1,5 +1,3 @@
-# Brandabur Sample page
-
 ## Instructional design
 
 This is a project I created inside PayPal, working with a SME. This will not be publicly available and is published for information only. Not for re-use.
