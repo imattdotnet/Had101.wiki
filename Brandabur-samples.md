@@ -11,7 +11,7 @@ Sample 2: ~ 240 pages
 [BEA WebLogic Portal 4.0 Getting Started with Portals and Portlets](https://github.com/imattdotnet/Had101/files/14015765/portal4.pdf)
  
 Sample 3: ~ 142 pages
-[BEA WebLogic Portal 7.0 Development Guide](https://github.com/imattdotnet/Had101/files/14015800/Portal70DevBook.pdf)
+[BEA WebLogic Portal 7.0 Development Guide](https://docs.oracle.com/cd/E13222_01/wls/docs70/index.html)
  - Introduction to WebLogic Portal Development 
  - Developing Portals – Tutorials
  - Building Custom Templates
